@@ -1,0 +1,39 @@
+baseURL = "https://mmartinovic123.github.io/experiment/"
+languageCode = "en-us"
+title = "Smoke & Fire | BBQ Journal"
+enableRobotsTXT = true
+summaryLength = 28
+
+[pagination]
+  pagerSize = 9
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[params]
+  description = "A personal BBQ journal for low-and-slow cooking, competition-style barbecue, recipes, experiments and the people behind the smoke."
+  author = "Smoke & Fire"
+  heroEyebrow = "LOW & SLOW · FIRE · COMMUNITY"
+  heroTitle = "Good barbecue takes time."
+  heroText = "Notes from the pit: recipes, cooks, smoke, stories and the people who make barbecue worth sharing."
+
+[[menus.main]]
+  name = "Journal"
+  pageRef = "/posts"
+  weight = 10
+
+[[menus.main]]
+  name = "Recipes"
+  pageRef = "/recipes"
+  weight = 20
+
+[[menus.main]]
+  name = "Sponsors"
+  pageRef = "/sponsors"
+  weight = 30
+
+[[menus.main]]
+  name = "About"
+  pageRef = "/about"
+  weight = 40
