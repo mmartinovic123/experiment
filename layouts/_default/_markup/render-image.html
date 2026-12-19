@@ -1,0 +1,1 @@
+{{- $destination := .Destination -}}{{- $url := urls.Parse $destination -}}{{- if not $url.IsAbs -}}{{- $destination = relURL $destination -}}{{- end -}}<img src="{{ $destination }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy">
